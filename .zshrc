@@ -26,7 +26,7 @@ tw () { streamlink twitch.tv/$@ best --player mpv;} # twitch viewer
 alias dtiso='node -e "console.log(new Date().toISOString())"' # print iso date
 alias dt=dtiso
 alias week='date +%V'
-alias vim=nvim
+#alias vim=nvim
 alias minify='node -e "console.log(JSON.stringify(JSON.parse(require(\"fs\").readFileSync(0,\"utf-8\"))));"'
 
 
@@ -49,13 +49,13 @@ if [[ "$(uname)" == "Linux" ]]; then
 
   # fix ghostty tilde key not working
   # sudo pacman -S fcitx5-im
-  export GTK_IM_MODULE=fcitx
-  export QT_IM_MODULE=fcitx
-  export XMODIFIERS=@im=fcitx
+  #export GTK_IM_MODULE=fcitx
+  #export QT_IM_MODULE=fcitx
+  #export XMODIFIERS=@im=fcitx
   #export GTK_IM_MODULE=simple
 
-  export PATH="/home/djs/Code/video_transcoding:$PATH"
-  export PATH="/home/djs/Code/other_video_transcoding:$PATH"
+  #export PATH="/home/djs/Code/video_transcoding:$PATH"
+  #export PATH="/home/djs/Code/other_video_transcoding:$PATH"
 fi
 
 pbjq() { pbpaste|jq; }
@@ -92,13 +92,15 @@ isodate() {
   date -u +"%Y-%m-%dT%H.%M.%SZ"
 }
 
+cb() {
+  # current branch
+  git branch --show-current || git rev-parse --abbrev-ref HEAD
+}
+
 alias AEMU=$ANDROID_SDK_HOME/emulator/emulator
 
 source <(fzf --zsh)
 export ANSIBLE_HOST_KEY_CHECKING=False
-
-# default to node 20
-nvm use 24 >/dev/null
 
 # cd = zoxide
 eval "$(zoxide init zsh --cmd cd)"
