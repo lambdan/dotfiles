@@ -1,0 +1,175 @@
+// Place your key bindings in this file to override the defaults
+
+[
+  // ─────────────────────────────────────────────
+  // Editor / terminal switching
+  // ─────────────────────────────────────────────
+
+  {
+    "key": "cmd+t",
+    "command": "workbench.action.terminal.focus",
+    "when": "!terminalFocus"
+  },
+
+  {
+    "key": "cmd+t",
+    "command": "workbench.action.focusFirstEditorGroup",
+    "when": "terminalFocus"
+  },
+
+  // Cmd+N = New terminal when in terminal
+    {
+    "key": "cmd+n",
+    "command": "workbench.action.terminal.new",
+    "when": "terminalFocus"
+  },
+
+  // ─────────────────────────────────────────────
+  // Cmd+1..7 — editor tabs 
+  // ─────────────────────────────────────────────
+
+  {
+    "key": "cmd+1",
+    "command": "workbench.action.openEditorAtIndex1",
+    "when": "!terminalFocus"
+  },
+  {
+    "key": "cmd+2",
+    "command": "workbench.action.openEditorAtIndex2",
+    "when": "!terminalFocus"
+  },
+  {
+    "key": "cmd+3",
+    "command": "workbench.action.openEditorAtIndex3",
+    "when": "!terminalFocus"
+  },
+  {
+    "key": "cmd+4",
+    "command": "workbench.action.openEditorAtIndex4",
+    "when": "!terminalFocus"
+  },
+  {
+    "key": "cmd+5",
+    "command": "workbench.action.openEditorAtIndex5",
+    "when": "!terminalFocus"
+  },
+  {
+    "key": "cmd+6",
+    "command": "workbench.action.openEditorAtIndex6",
+    "when": "!terminalFocus"
+  },
+  {
+    "key": "cmd+7",
+    "command": "workbench.action.openEditorAtIndex7",
+    "when": "!terminalFocus"
+  },
+  // ─────────────────────────────────────────────
+  // Cmd+1..7 — terminal tabs 
+  // ─────────────────────────────────────────────
+  {
+    "key": "cmd+1",
+    "command": "workbench.action.terminal.focusAtIndex1",
+    "when": "terminalFocus"
+  },
+  {
+    "key": "cmd+2",
+    "command": "workbench.action.terminal.focusAtIndex2",
+    "when": "terminalFocus"
+  },
+  {
+    "key": "cmd+3",
+    "command": "workbench.action.terminal.focusAtIndex3",
+    "when": "terminalFocus"
+  },
+  {
+    "key": "cmd+4",
+    "command": "workbench.action.terminal.focusAtIndex4",
+    "when": "terminalFocus"
+  },
+  {
+    "key": "cmd+5",
+    "command": "workbench.action.terminal.focusAtIndex5",
+    "when": "terminalFocus"
+  },
+  {
+    "key": "cmd+6",
+    "command": "workbench.action.terminal.focusAtIndex6",
+    "when": "terminalFocus"
+  },
+  {
+    "key": "cmd+7",
+    "command": "workbench.action.terminal.focusAtIndex7",
+    "when": "terminalFocus"
+  },
+
+  // ─────────────────────────────────────────────
+  // Ctrl+Tab — editor / terminal
+  // ─────────────────────────────────────────────
+
+  {
+    "key": "ctrl+tab",
+    "command": "workbench.action.nextEditor",
+    "when": "!terminalFocus"
+  },
+
+  {
+    "key": "ctrl+shift+tab",
+    "command": "workbench.action.previousEditor",
+    "when": "!terminalFocus"
+  },
+
+  {
+    "key": "ctrl+tab",
+    "command": "workbench.action.terminal.focusNext",
+    "when": "terminalFocus"
+  },
+
+  {
+    "key": "ctrl+shift+tab",
+    "command": "workbench.action.terminal.focusPrevious",
+    "when": "terminalFocus"
+  },
+
+  // ─────────────────────────────────────────────
+  // Vim
+  // ─────────────────────────────────────────────
+
+  {
+    "key": "f1",
+    "command": "-workbench.action.showCommands"
+  },
+
+  {
+    "key": "f1",
+    "command": "toggleVim"
+  },
+
+  // ─────────────────────────────────────────────
+  // F12 and CMD-D go to definition, CTRL+o and CMD-B go back
+  // ─────────────────────────────────────────────
+
+  {
+    "key": "f12",
+    "command": "editor.action.revealDefinition"
+  },
+
+  {
+    "key": "cmd+d",
+    "command": "editor.action.revealDefinition"
+  },
+
+  {
+    "key": "ctrl+o",
+    "command": "workbench.action.navigateBack"
+  },
+
+  {
+    "key": "cmd+b",
+    "command": "workbench.action.navigateBack"
+  },
+  // CMD+G = search (grep)
+  {
+    "key": "cmd+g",
+    "command": "workbench.action.quickTextSearch"
+  }
+]
