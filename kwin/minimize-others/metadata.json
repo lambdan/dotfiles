@@ -1,0 +1,6 @@
+{
+  "KPlugin": { "Id": "minimize-others", "Name": "Minimize Others", "Version": "1.0" },
+  "KPackageStructure": "KWin/Script",
+  "X-Plasma-API": "javascript",
+  "X-Plasma-MainScript": "code/main.js"
+}
