@@ -19,7 +19,7 @@ set incsearch hlsearch           " search as you type, highlight matches
 set shortmess-=S                 " show match count, e.g. [3/12]
 set scrolloff=4                  " keep a few lines visible around the cursor
 set splitbelow splitright
-set clipboard=unnamed            " yank/paste via the system clipboard
+set clipboard=unnamed,unnamedplus " yank/paste via the system clipboard
 set expandtab shiftwidth=2 softtabstop=2
 set numberwidth=3
 " set mouse=a
